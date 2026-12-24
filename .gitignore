@@ -1,0 +1,9 @@
+/gitckpt
+/bin/
+/dist/
+*.exe
+*.test
+*.out
+coverage.txt
+.env
+.env.*
